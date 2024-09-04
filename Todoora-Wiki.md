@@ -7,7 +7,7 @@
 This Wiki serves as the primary resource for developers, contributors, and users who want to learn more about the **Todoora** app, its features, and how to contribute. Here's what you'll find:
 
 ### **User Guide**
-Explore the [Todoora User Guide](https://github.com/george-killua/Todoora/wiki/Todoora---User-Guide) to learn how to use the app's core features, from creating tasks to setting reminders and syncing with the cloud.
+Explore the [Todoora User Guide](https://github.com/george-killua/Todoora/wiki/Todoora-‐-User-Guide) to learn how to use the app's core features, from creating tasks to setting reminders and syncing with the cloud.
 
 ### **Development Documentation**
 If you're interested in contributing to the project or want to learn more about how it works under the hood, this section contains key information:
